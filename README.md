@@ -1,19 +1,12 @@
-# The Great Maze Escape
+# The Great Maze Escape — Scratch Deluxe
 
-A responsive, standalone maze game with an always-centered player and a 3 × 3 camera. Three levels, dungeon pixel art, moving guardians, elapsed time, step counter, pause, restart and fullscreen.
+Game Scratch (.sb3) dengan kamera 3 × 3 dan pemain selalu berada di blok tengah.
 
-## Play locally
+## Cara main di PC
 
-Download this repository as a ZIP using **Code → Download ZIP**, extract it, and open `index.html` in Chrome, Edge or Firefox. No server, dependencies, or installation are required.
+1. Klik file `Great Maze Escape - Scratch Deluxe.sb3`, lalu **Download raw file**.
+2. Buka [Scratch Editor](https://scratch.mit.edu/projects/editor/) atau Scratch Desktop.
+3. Pilih **File → Load from your computer** dan buka file `.sb3`.
+4. Klik bendera hijau. Gunakan tombol panah / WASD atau tombol layar. Gunakan mode layar penuh agar panggung membesar proporsional.
 
-## Controls
-
-- Arrow keys or WASD: move
-- Esc: pause/resume
-- Touchscreen: on-screen directional buttons or swipe
-
-Find the glowing green exit to advance to the next level. Avoid the guardians in the final level.
-
-## GitHub Pages
-
-If Pages is available for this repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. The repository is private; Pages availability depends on the account and repository settings.
+Tiga level, aset pixel art, penjaga pada level terakhir, dan pintu keluar bercahaya. Semua logika dapat diedit menggunakan blok Scratch asli. Tidak membutuhkan HTML atau JavaScript.
